@@ -1,0 +1,50 @@
+export const metadata = {
+  title: 'Getting Started with [Product Name]',
+  description: 'Everything you need to know to get up and running in under an hour.',
+  date: '2024-03-01',
+  author: '{/* TODO: author */}',
+  readTime: '6 min read',
+}
+
+# Getting Started with [Product Name] {/* TODO: copy */}
+
+Getting up and running with [Product Name] takes less than an hour. This guide walks you through the core steps every new team should complete in their first session.
+
+## Step 1: Connect your CRM {/* TODO: copy */}
+
+The first thing you should do after signing up is connect your CRM. [Product Name] syncs bidirectionally with Salesforce and HubSpot out of the box.
+
+Navigate to **Settings → Integrations** and click your CRM's logo. You'll be guided through OAuth authorization and field mapping in about 10 minutes.
+
+**Tips for a clean sync:**
+- Map your custom opportunity stages to [Product Name]'s pipeline stages before running the initial sync
+- If you have more than 5,000 historical records, schedule the initial sync for off-hours
+- Review the conflict resolution rules so you know what happens when data differs between systems
+
+## Step 2: Set up your pipeline views {/* TODO: copy */}
+
+Once your CRM is connected and the initial sync is complete, build your first pipeline view.
+
+A pipeline view is a filtered, configured snapshot of your deals. Most teams create three:
+
+1. **My pipeline** — deals owned by the logged-in user
+2. **Team pipeline** — all active deals for a specific team or territory
+3. **At-risk deals** — deals that haven't moved in 14+ days
+
+Each view is shareable and can be set as a default for specific roles.
+
+## Step 3: Build your first automation {/* TODO: copy */}
+
+Automation is where most teams see the fastest ROI. Start simple: automate your deal handoff from SDR to AE.
+
+In the **Workflows** section, click **New workflow** and choose the **Deal handoff** template. Configure:
+
+- The trigger: "Deal stage changes to Qualified"
+- The action: "Assign to AE based on round-robin rule" + "Send Slack notification to assigned AE"
+- The condition: "Only for deals with annual value > $X"
+
+This single workflow typically saves 30 minutes per deal and eliminates dropped handoffs.
+
+---
+
+Ready to go deeper? Book a [personalized demo](/demo) or explore our [integrations library](/integrations).
