@@ -100,7 +100,7 @@ export default async function CourseDetailPage({
             </span>
             <span className="course-hero-meta-item">⭐ {course.rating} rating</span>
             <span className="course-hero-meta-item">{course.students.toLocaleString()} students</span>
-            <span className="course-hero-meta-item" style={{ marginLeft: "auto", fontSize: "24px", fontWeight: 700, letterSpacing: "-0.02em" }}>
+            <span className="course-hero-meta-item" style={{ marginLeft: "auto", fontSize: "24px", fontWeight: 700, letterSpacing: "-0.02em", fontFamily: "var(--font-display, 'Space Grotesk', sans-serif)" }}>
               ${course.price}
             </span>
             <Link href="/signup" className="btn-primary">

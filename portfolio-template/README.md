@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio Template
 
-## Getting Started
+An editorial, minimalist portfolio website built with Next.js and Tailwind CSS. Inspired by the clean typographic aesthetic of middleplane.com — generous whitespace, tight letter-spacing, and a strict black-and-white palette.
 
-First, run the development server:
+## Quick start
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# → http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Next.js 15** — App Router
+- **React 19** — TypeScript strict mode
+- **Tailwind CSS v4** — configured via `@theme {}` tokens in `app/globals.css`, no config file
+- **Font** — [Syne](https://fonts.google.com/specimen/Syne) (body + headings)
+- **Palette** — `#ffffff` bg · `#0a0a0a` text · `#888888` muted · `#e4e4e4` borders
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Pages
 
-## Learn More
+| Route | Description |
+|---|---|
+| `/` | Hero, selected work grid, brief bio |
+| `/portfolio` | Full project archive |
+| `/about` | Extended bio, experience, approach |
+| `/jobs` | Open roles / availability |
 
-To learn more about Next.js, take a look at the following resources:
+## What it can be adapted to
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Use case | What to change |
+|---|---|
+| **Freelance designer portfolio** | Swap work grid images, update bio copy, add a contact form to `/about` |
+| **Photographer** | Replace text-heavy grid with full-bleed image tiles; add a `/prints` shop page |
+| **Developer portfolio** | Add a `/projects` page with GitHub links and tech stack tags |
+| **Creative director** | Add a `/clients` page and case study sub-pages under `/portfolio/[slug]` |
+| **Agency showcase** | Extend `/jobs` into a full careers section; add a `/contact` lead form |
+| **Personal blog** | Add MDX blog support (see `saas-template` for the pattern) and link from homepage |
+| **Artist website** | Add a `/shop` page with static product listings, wire Stripe later |
+| **Consultant / advisor** | Turn `/jobs` into a `/services` page with a booking CTA |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Customising
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Copy** — placeholder text is marked `{/* TODO: copy */}`
+- **Images** — drop files into `public/` and reference with `<Image src="/your-file.jpg" />`
+- **Colours** — edit the `@theme {}` block in `app/globals.css`
+- **Fonts** — swap the import in `app/layout.tsx`; update the CSS variable name to match
+- **Nav links** — edit `app/components/Navigation.tsx`

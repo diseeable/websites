@@ -24,7 +24,12 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-h1, h2, h3, h4 {
+h1, h2, h3, h4,
+.course-card-price,
+.course-sidebar-price,
+.pricing-price,
+.session-card-price,
+.value-card-number {
   font-family: var(--font-display, 'Space Grotesk', 'Helvetica Neue', sans-serif);
   letter-spacing: -0.02em;
 }
